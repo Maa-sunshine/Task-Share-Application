@@ -1,0 +1,34 @@
+{
+  "name": "task-share-application",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vinext dev",
+    "dev:next": "next dev",
+    "build": "vinext build",
+    "deploy": "vinext-cloudflare deploy",
+    "cf:typegen": "cf workers types"
+  },
+  "dependencies": {
+    "@vinext/cloudflare": "^1.4.8",
+    "next": "^15.5.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-server-dom-webpack": "19.3.1",
+    "vinext": "^1.4.8"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.3",
+    "@types/node": "^22.15.30",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-rsc": "^0.5.37",
+    "cf": "^1.0.0",
+    "typescript": "^5.9.2",
+    "vite": "^8.4.2"
+  }
+}

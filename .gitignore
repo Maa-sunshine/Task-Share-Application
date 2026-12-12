@@ -16,9 +16,13 @@
 # next.js
 /.next/
 /out/
+/.cloudflare/
+/.vinext/
+/.wrangler/
 
 # production
 /build
+/dist/
 
 # misc
 .DS_Store
